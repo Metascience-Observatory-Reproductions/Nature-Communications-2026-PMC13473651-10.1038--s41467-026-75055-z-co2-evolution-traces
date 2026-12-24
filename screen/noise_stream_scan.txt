@@ -1,0 +1,20 @@
+19 CO2 traces x 1119 seeds x 2 alignments, 20000 draws each
+Figure 2 col Q rows 4-966 (963 values): r=0.194 seed 155 odd draw 11726; r=0.191 seed 995 even draw 1562; r=0.190 seed 756 odd draw 13460
+Figure 2 col S rows 4-2674 (2671 values): r=0.122 seed 585 odd draw 15782; r=0.119 seed 408 even draw 12062; r=0.117 seed 134 odd draw 11182
+Figure 4 col Z rows 4-2893 (2890 values): r=0.079 seed 457 odd draw 7918; r=0.074 seed 865 odd draw 404; r=0.072 seed 523 odd draw 4760
+Figure 4 col AB rows 4-2136 (2133 values): r=0.100 seed 863 even draw 16058; r=0.097 seed 430 odd draw 12823; r=0.097 seed 614 even draw 15344
+Figure S5 col E rows 3-1594 (1592 values): r=0.130 seed 905 odd draw 15562; r=0.126 seed 233 odd draw 2848; r=0.121 seed 753 odd draw 7295
+Figure S9 col K rows 5-1584 (1580 values): r=0.115 seed 312 odd draw 71; r=0.110 seed 200 even draw 17479; r=0.108 seed 59 even draw 13736
+Figure S9 col M rows 5-1276 (1272 values): r=0.195 seed 684 odd draw 15283; r=0.193 seed 407 even draw 2034; r=0.192 seed 361 odd draw 2264
+Figure S9 col P rows 5-2504 (2500 values): r=0.104 seed 1096 even draw 2929; r=0.103 seed 1083 even draw 8592; r=0.103 seed 755 even draw 11149
+Figure S9 col R rows 5-1114 (1110 values): r=0.186 seed 497 even draw 4211; r=0.182 seed 1026 odd draw 1693; r=0.182 seed 692 even draw 10550
+Figure S9 col U rows 5-1631 (1627 values): r=0.098 seed 92 odd draw 6932; r=0.094 seed 857 odd draw 5818; r=0.093 seed 229 even draw 16184
+Figure S9 col W rows 5-837 (833 values): r=0.223 seed 181 odd draw 3705; r=0.220 seed 814 even draw 5531; r=0.217 seed 263 even draw 559
+Figure S9 col Z rows 5-2511 (2507 values): r=0.109 seed 895 odd draw 2303; r=0.104 seed 903 odd draw 14950; r=0.102 seed 676 odd draw 12942
+Figure S9 col AB rows 5-1752 (1748 values): r=0.156 seed 268 odd draw 9965; r=0.155 seed 860 odd draw 11313; r=0.153 seed 2026 even draw 18125
+Figure S10 col E rows 4-1522 (1519 values): r=0.150 seed 317 odd draw 153; r=0.146 seed 529 even draw 6446; r=0.144 seed 537 even draw 1016
+Figure S10 col G rows 4-3028 (3025 values): r=0.125 seed 673 even draw 16140; r=0.117 seed 869 even draw 14994; r=0.116 seed 388 even draw 11529
+Figure S13 col B rows 3-2673 (2671 values): r=0.122 seed 585 odd draw 15782; r=0.119 seed 408 even draw 12062; r=0.117 seed 134 odd draw 11182
+Figure S14 col M rows 3-1060 (1058 values): r=0.859 seed 42 even draw 271; r=0.172 seed 1010 odd draw 594; r=0.171 seed 692 even draw 6095
+Figure S15 col G rows 4-1763 (1760 values): r=0.146 seed 642 even draw 2640; r=0.138 seed 350 even draw 17478; r=0.136 seed 938 odd draw 10329
+Figure S15 col I rows 4-1821 (1818 values): r=0.983 seed 101 odd draw 3062; r=0.154 seed 543 odd draw 2581; r=0.152 seed 504 even draw 12665

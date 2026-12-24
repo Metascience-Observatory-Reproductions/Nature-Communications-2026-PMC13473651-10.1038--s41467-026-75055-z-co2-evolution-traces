@@ -1,0 +1,3 @@
+panel_line,plotted_vertices,file_values_in_x_range,file_values_on_line,reproduced_cells_on_line,reproduced_cells_in_x_range,vertices_without_file_value,file_values_beyond_axis_end,max_distance_nmol_s,median_distance_nmol_s,median_distance_to_other_line_nmol_s,tolerance
+S15b 0.1 mA/cm2,1623,1736,1736,0,0,0,24,0.182,0.043,0.148,0.3 pt (0.21 nmol/s or 25 s)
+S15b 0.025 mA/cm2,1697,1736,1736,1688,1688,1,82,0.193,0.044,0.679,0.3 pt (0.21 nmol/s or 25 s)
