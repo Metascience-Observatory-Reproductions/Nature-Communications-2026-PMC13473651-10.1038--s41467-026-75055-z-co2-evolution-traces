@@ -3,7 +3,7 @@
 **Summary**
 
 - The paper's Source Data file plots, in Fig. S15b, the CO2 evolution rate during acid titration of the precipitate from the 0.025 mA cm⁻² run (sheet `Figure S15`, column I, 1,818 cells). Every cell equals a smooth baseline curve plus 0.5759 × a NumPy normal draw from `np.random.seed(101)`, draws 3062–4879 in row order. With the baseline described by 29 fitted cubic pieces, 1,765 of 1,818 cells are reproduced at the printed 5 decimals. Another 51 are within one unit of the last digit, and the 2 cells printed with 8 decimals match at 5.
-- The noise term is not a fitted quantity. It comes from the generator: with the draws shifted by one position, or from seed 100, the same baseline fit reproduces 4 cells.
+- The noise scale is fitted together with the baseline, but the noise draws are not. They come from the generator: with the draws shifted by one position, or from seed 100, the same baseline fit reproduces 4 cells.
 - The paper presents the trace as a mass-spectrometry measurement and uses it to report a purity of about 90%. The file's trace integrates to 74.99 µmol CO2, the "75 μmol" of the figure caption.
 - A second trace, Fig. S14d, equals a smooth curve plus 0.25 × NumPy `seed(42)` normal draws 271–1328. The curve was not recovered, so no Fig. S14d cell is counted as reproduced.
 - All 1,736 file values in the plotted range of each Fig. S15b line lie on the published lines (within 0.21 nmol/s).
