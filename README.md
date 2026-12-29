@@ -291,6 +291,7 @@ cover the rest of the reproduction.
 | `compare.csv` | sheet row, time, draw, published, generated, diff |
 | `checks.py` | the numbered supporting observations |
 | `make_overlays.py` | reads Fig. S15b from the Supplementary Information PDF; writes `figure_comparison.csv`, `figure_points.csv` and `overlays/figure_S15b_replot.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure_points.csv` | the figure comparison and the plotted line vertices in axis units |
 | `search_noise_streams.py` | the correlation search of all 19 CO2 traces against NumPy normal streams |
 | `screen/` | output of that search and of the rngdetect CPU screen of the 0.1 mA cm⁻² trace |
@@ -303,7 +304,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the Supplementary Information PDF in sources/
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

@@ -27,6 +27,10 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 PDF = "sources/41467_2026_75055_MOESM1_ESM.pdf"
 PAGE = 13                                     # 0-based: printed page 14
 PANEL = fitz.Rect(296, 86, 428, 202)          # panel b, with axis labels
